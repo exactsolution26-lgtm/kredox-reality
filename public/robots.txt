@@ -1,0 +1,13 @@
+# Robots.txt for Kredox Reality
+
+# Allow all public pages
+User-agent: *
+Allow: /
+Allow: /property/
+
+# Disallow admin routes
+Disallow: /admin/
+Disallow: /admin/leads
+
+# Sitemap location
+Sitemap: https://yoursite.com/sitemap.xml
